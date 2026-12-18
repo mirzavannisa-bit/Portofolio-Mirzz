@@ -1,0 +1,504 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="Css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <nav class="nav-container">
+
+            <!-- Logo -->
+            <a href="#" class="logo">
+                Port<span>folio.</span>
+            </a>
+
+            <!-- Menu -->
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills & Music</a></li>
+                <li><a href="#person" class="nav-link">Someone</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <!-- Tombol Hamburger -->
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+        </nav>
+    </header>
+
+    <!-- Contoh Isi Website -->
+    
+<!-- Home Section -->
+<section id="home" class="home">
+
+    <!-- Text Introduction -->
+    <div class="home-content">
+        <p class="greeting">HELLO, WELCOME TO MY PORTFOLIO</p>
+
+        <h1>
+            I'm <span>Mirzz WebDev</span>
+        </h1>
+
+        <h2>Creative Web Developer</h2>
+
+        <p class="description">
+            Saya seorang web developer yang tertarik
+            dengan desain website modern, kreatif,
+            dan responsif.
+        </p>
+
+        <a href="#about" class="btn">Explore About Me</a>
+    </div>
+
+    <!-- ID Card -->
+    <div class="card-wrapper">
+
+        <div class="id-card">
+
+            <div class="card-top">
+                <span>MY PROFILE</span>
+                <span class="card-dot"></span>
+            </div>
+
+            <div class="profile-image">
+                <img src="Img/image.png" alt="Profile Photo">
+            </div>
+
+            <div class="profile-info">
+                <h2>Your Name</h2>
+                <p>Frontend Developer</p>
+            </div>
+
+            <div class="card-line"></div>
+
+            <div class="profile-details">
+                <div>
+                    <span>SKILLS</span>
+                    <p>HTML, CSS, JavaScript</p>
+                </div>
+
+                <div>
+                    <span>STATUS</span>
+                    <p>Student</p>
+                </div>
+            </div>
+
+            <div class="card-footer">
+                <span>PORTFOLIO 2026</span>
+                <span>✦</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+    
+<!-- ABOUT ME SECTION -->
+<section id="about" class="about">
+
+    <!-- About Text -->
+    <div class="about-content slide-left">
+
+        <p class="section-subtitle">GET TO KNOW ME</p>
+
+        <h1>About <span>Me</span></h1>
+
+        <h2>Hello, I'm Mirzz.</h2>
+
+        <p class="about-description">
+            Saya adalah seorang pelajar yang gemar
+            terhadap programming dan memiliki hobi
+            lain yaitu mountaineering.
+
+            Saya juga memiliki beberapa skill khusus
+            yang terus saya kembangkan untuk
+            meningkatkan kemampuan dan pengalaman
+            diri saya.
+        </p>
+
+        <a href="#skills" class="about-btn">
+            Discover My Skills
+        </a>
+
+    </div>
+
+
+   
+
+</section>
+
+
+    <!-- ========== SKILLS (kiri) + MUSIC (kanan) ========== -->
+<div class="skills-music">
+
+    <!-- SKILLS -->
+    <section id="skills">
+        <h1>My Skills</h1>
+
+        <!-- About Information -->
+        <div class="about-cards slide-up">
+
+            <!-- Card 1 -->
+            <div class="about-card" onclick="openModal('programming')">
+                <div class="about-icon">
+                    <i class="icon-code">&lt;/&gt;</i>
+                </div>
+
+                <div>
+                    <h3>Programming</h3>
+                    <p>
+                        Tertarik mempelajari coding,
+                        teknologi, dan pengembangan website.
+                    </p>
+                </div>
+            </div>
+
+
+            <!-- Card 2 -->
+            <div class="about-card" onclick="openModal('mountaineering')">
+                <div class="about-icon">
+                    <span>▲</span>
+                </div>
+
+                <div>
+                    <h3>Mountaineering</h3>
+                    <p>
+                        Menyukai petualangan alam,
+                        pendakian gunung, dan eksplorasi.
+                    </p>
+                </div>
+            </div>
+
+
+            <!-- Card 3 -->
+            <div class="about-card" onclick="openModal('skills')">
+                <div class="about-icon">
+                    <span>✦</span>
+                </div>
+
+                <div>
+                    <h3>Special Skills</h3>
+                    <p>
+                        Memiliki beberapa kemampuan khusus
+                        yang terus diasah dan dikembangkan.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- MUSIC -->
+    <section id="music">
+
+        <div class="music-box slide-up">
+
+            <h1 class="music-title">My Favorite Music</h1>
+
+            <div class="music-cards">
+
+                <div class="about-card" onclick="openMusic('song1')">
+                    <div class="about-icon">
+                        <img src="Img/fxy.jpeg" alt="Fix You">
+                    </div>
+                    <div>
+                        <h3>Fix You</h3>
+                        <p>Coldplay</p>
+                    </div>
+                </div>
+
+                <div class="about-card" onclick="openMusic('song2')">
+                     <div class="about-icon">
+                        <img src="Img/sts.jpeg" alt="Someone to Stay">
+                    </div>
+                    <div>
+                        <h3>Someone to Stay</h3>
+                        <p>Vancouver Sleep Clinic</p>
+                    </div>
+                </div>
+
+                <div class="about-card" onclick="openMusic('song3')">
+                     <div class="about-icon">
+                        <img src="Img/aboutyou.jpeg" alt="About You">
+                    </div>
+                    <div>
+                        <h3>About You</h3>
+                        <p>The 1975</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+</div>
+<!-- ========== AKHIR SKILLS + MUSIC ========== -->
+
+
+<!-- MODAL SKILLS (di luar pembungkus) -->
+<div class="modal-overlay" id="modalOverlay">
+    <div class="modal-dialog">
+        <div class="modal-content">
+
+            <!-- Modal Header -->
+            <div class="modal-header">
+                <div>
+                    <span class="modal-subtitle">ABOUT MYSELF</span>
+                    <h3 id="modalTitle">Programming</h3>
+                </div>
+
+                <button class="btn-close" onclick="closeModal()">
+                    &times;
+                </button>
+            </div>
+
+
+            <!-- Modal Body -->
+            <div class="modal-body">
+                <img id="modalImage" src="Img/programing.jpeg" alt="Modal Image">
+
+                <p id="modalDescription">
+                    Saya memiliki ketertarikan dalam dunia programming.
+                </p>
+
+                <div class="modal-info" id="modalInfo">
+                    <p>HTML</p>
+                    <p>CSS</p>
+                    <p>JavaScript</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+<!-- MODAL MUSIC (di luar pembungkus) -->
+<div class="modal-overlay" id="musicModal">
+    <div class="modal-dialog">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <div>
+                    <span class="modal-subtitle">NOW PLAYING</span>
+                    <h3 id="songTitle">Judul Lagu</h3>
+                </div>
+                <button class="btn-close" onclick="closeMusic()">&times;</button>
+            </div>
+
+            <div class="modal-body music-player">
+
+                <div class="music-cover" id="musicCover">
+                    <img id="coverImg" src="" alt="Cover lagu">
+                </div>
+
+                <p class="song-artist" id="songArtist">Nama Artis</p>
+
+                <!-- Seek bar -->
+                <input type="range" class="seek-bar" id="seekBar" min="0" max="100" value="0">
+
+                <div class="time-row">
+                    <span id="currentTime">0:00</span>
+                    <span id="totalTime">0:00</span>
+                </div>
+
+                <button class="play-btn" id="playBtn" onclick="togglePlay()">▶</button>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ========== MY FAVORITE PERSON ========== -->
+<section id="person">
+
+    <!-- Hati melayang (dekorasi) -->
+    <div class="hearts" aria-hidden="true">
+        <span style="--x:5%;  --s:16px; --t:9s;  --d:0s;   --sway:18px;">♥</span>
+        <span style="--x:14%; --s:26px; --t:12s; --d:2s;   --sway:-24px;">♥</span>
+        <span style="--x:23%; --s:14px; --t:8s;  --d:4s;   --sway:14px;">♥</span>
+        <span style="--x:32%; --s:22px; --t:11s; --d:1s;   --sway:-20px;">♥</span>
+        <span style="--x:41%; --s:30px; --t:13s; --d:3s;   --sway:26px;">♥</span>
+        <span style="--x:50%; --s:15px; --t:9s;  --d:5.5s; --sway:-16px;">♥</span>
+        <span style="--x:59%; --s:24px; --t:12s; --d:0.5s; --sway:22px;">♥</span>
+        <span style="--x:68%; --s:18px; --t:10s; --d:2.5s; --sway:-18px;">♥</span>
+        <span style="--x:76%; --s:28px; --t:14s; --d:4.5s; --sway:24px;">♥</span>
+        <span style="--x:84%; --s:16px; --t:9s;  --d:1.5s; --sway:-14px;">♥</span>
+        <span style="--x:91%; --s:24px; --t:11s; --d:3.5s; --sway:20px;">♥</span>
+        <span style="--x:97%; --s:14px; --t:8s;  --d:6s;   --sway:-12px;">♥</span>
+    </div>
+
+    <!-- Judul -->
+    <div class="person-head slide-up">
+        <p class="person-subtitle">FOR SOMEONE SPECIAL</p>
+        <h1>My Favorite <span>Person</span></h1>
+        <p class="person-intro">
+            Ada seseorang yang membuat hari biasa terasa istimewa.
+            Di sini aku simpan sedikit tentang dia.
+        </p>
+    </div>
+
+    <!-- Kolom foto -->
+    <div class="person-gallery slide-up">
+
+        <figure class="polaroid">
+            <div class="polaroid-photo">
+                <img src="Img/3.jpeg" alt="Foto 1"
+                     onerror="this.style.display='none'">
+            </div>
+            <figcaption>Senyum yang kusuka</figcaption>
+        </figure>
+
+        <figure class="polaroid">
+            <div class="polaroid-photo">
+                <img src="Img/2.jpeg" alt="Foto 2"
+                     onerror="this.style.display='none'">
+            </div>
+            <figcaption>Hari paling indah</figcaption>
+        </figure>
+
+        <figure class="polaroid">
+            <div class="polaroid-photo">
+                <img src="Img/1.jpeg" alt="Foto 3"
+                     onerror="this.style.display='none'">
+            </div>
+            <figcaption>Selalu di hatiku</figcaption>
+        </figure>
+
+    </div>
+
+    <!-- Kata-kata romantis -->
+    <div class="love-words slide-up">
+
+        <div class="love-quote">
+            <span class="quote-mark">“</span>
+            <p>
+                Di antara jutaan orang di dunia ini,
+                hatiku selalu memilihmu. Bukan karena kamu sempurna,
+                tapi karena bersamamu, aku merasa pulang.
+                LOVEE YOUU SAYANGG
+            </p>
+        </div>
+
+        <div class="love-list">
+            <div class="love-item">
+                <span class="love-icon">♥</span>
+                <p>Tawamu adalah lagu favoritku yang tak pernah bosan kudengar.</p>
+            </div>
+            <div class="love-item">
+                <span class="love-icon">♥</span>
+                <p>Bersamamu, waktu terasa terlalu cepat dan selalu kurang.</p>
+            </div>
+            <div class="love-item">
+                <span class="love-icon">♥</span>
+                <p>Terima kasih sudah hadir dan membuat hidupku lebih berwarna.</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+<!-- ========== AKHIR MY FAVORITE PERSON ========== -->
+
+    <!-- ========== CONTACT ME ========== -->
+<section id="contact">
+
+    <p class="section-subtitle">LET'S CONNECT</p>
+    <h1>Contact <span class="contact-accent">Me</span></h1>
+    <p class="contact-intro">
+        Ingin berkenalan atau berdiskusi? Klik salah satu kartu di bawah
+        untuk menghubungi saya.
+    </p>
+
+    <div class="contact-cards slide-up">
+
+        <!-- Instagram -->
+        <a href="https://www.instagram.com/mirujaa6?avpt=MWZ1amxqbHN1c2V4ag%3D%3D&utm_source=qr"
+           target="_blank" rel="noopener noreferrer"
+           class="contact-card instagram">
+            <div class="contact-icon">
+                <i class="fa-brands fa-instagram"></i>
+            </div>
+            <h3>Instagram</h3>
+            <p>@mirujaa6</p>
+            <span class="contact-go">Kunjungi →</span>
+        </a>
+
+        <!-- TikTok -->
+        <a href="https://www.tiktok.com/@wajipmirujaa?_r=1&_t=ZS-9CKPhz6nHHi"
+           target="_blank" rel="noopener noreferrer"
+           class="contact-card tiktok">
+            <div class="contact-icon">
+                <i class="fa-brands fa-tiktok"></i>
+            </div>
+            <h3>TikTok</h3>
+            <p>@wajipmirujaa</p>
+            <span class="contact-go">Kunjungi →</span>
+        </a>
+
+        <!-- GitHub -->
+        <a href="https://github.com/mirzavannisa-bit"
+           target="_blank" rel="noopener noreferrer"
+           class="contact-card github">
+            <div class="contact-icon">
+                <i class="fa-brands fa-github"></i>
+            </div>
+            <h3>GitHub</h3>
+            <p>Mirzz-WebDev</p>
+            <span class="contact-go">Kunjungi →</span>
+        </a>
+
+        <!-- WhatsApp -->
+        <a href="https://wa.me/62882008576816"
+           target="_blank" rel="noopener noreferrer"
+           class="contact-card whatsapp">
+            <div class="contact-icon">
+                <i class="fa-brands fa-whatsapp"></i>
+            </div>
+            <h3>WhatsApp</h3>
+            <p>+62 882-0085-76816</p>
+            <span class="contact-go">Chat →</span>
+        </a>
+
+    </div>
+
+</section>
+<!-- ========== AKHIR CONTACT ME ========== -->
+
+
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer">
+    <div class="footer-container footer-center">
+        <p class="footer-copy">
+            &copy; 2026 Mirzz WebDev. All rights reserved.
+        </p>
+    </div>
+</footer>
+
+<!-- ========== AKHIR FOOTER ========== -->
+
+
+    <!-- JavaScript -->
+    <script src="Js/script.js"></script>
+
+</body>
+</html>
