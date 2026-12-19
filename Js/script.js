@@ -96,21 +96,21 @@ animatedElements.forEach(element => {
 const modalData = {
     programming: {
         title: "Programming",
-        image: "img/programing.jpeg",
+        image: "Img/programing.jpeg",
         description: "Saya memiliki ketertarikan dalam dunia programming dan terus belajar mengembangkan kemampuan dalam membuat website.",
         info: ["HTML", "CSS", "JavaScript"]
     },
 
     mountaineering: {
         title: "Mountaineering",
-        image: "img/mount.jpeg",
+        image: "Img/mount.jpeg",
         description: "Mountaineering merupakan salah satu hobi saya. Kegiatan ini mengajarkan kedisiplinan, kerja sama, dan ketahanan diri.",
         info: ["Hiking", "Camping", "Teamwork"]
     },
 
     skills: {
         title: "Special Skills",
-        image: "img/skill.jpeg",
+        image: "Img/skill.jpeg",
         description: "Saya memiliki beberapa kemampuan yang terus dikembangkan untuk mendukung kegiatan belajar dan pengembangan diri.",
         info: ["Communication", "Problem Solving", "Teamwork"]
     }
